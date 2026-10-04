@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Sayali Pawar<br>💻 Java & Full-Stack Developer  <br>🌱 Currently learning Backend Development & DSA  <br>🚀 Passionate about building real-world scalable applications <br>📫 How to reach me sayalipawar1934@gmail.com<br>😄 Pronouns: She<br>⚡ Fun fact: I enjoy optimizing backend logic and solving challenging DSA problems.
+👋 Hi, I’m Sayali Pawar<br>💻 Java & Backend Developer  <br>🌱 Currently learning Backend Development & DSA  <br>🚀 Passionate about building real-world scalable applications <br>📫 How to reach me sayalipawar1934@gmail.com<br>😄 Pronouns: She<br>⚡ Fun fact: I enjoy optimizing backend logic and solving challenging DSA problems.
 
 
 ## 🌐 Socials:
